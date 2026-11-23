@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-16T13:25:30.854Z",
+  "fetched_at": "2026-11-23T15:44:23.327Z",
   "attribution": "Package data from ecosyste.ms (https://ecosyste.ms), licensed CC-BY-SA-4.0.",
   "license": "CC-BY-SA-4.0",
   "sources": [
@@ -18,11 +18,11 @@
   ],
   "cap": 5000,
   "counts": {
-    "total": 4547,
-    "sole_maintainer": 561,
-    "unfunded": 2908,
-    "has_advisories": 789,
-    "quiet": 1769,
+    "total": 4551,
+    "sole_maintainer": 587,
+    "unfunded": 2906,
+    "has_advisories": 790,
+    "quiet": 1755,
     "per_registry": {
       "npmjs.org": 625,
       "pypi.org": 522,
@@ -31,7 +31,7 @@
       "proxy.golang.org": 625,
       "repo1.maven.org": 625,
       "packagist.org": 548,
-      "nuget.org": 352
+      "nuget.org": 356
     }
   },
   "opt_outs_honoured": 0
